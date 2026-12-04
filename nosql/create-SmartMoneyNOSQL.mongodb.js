@@ -4,7 +4,7 @@ db.createCollection("Usuarios",{
         $jsonSchema: {
             bsonType: "object",
             required: ["_id","nombre","edad","genero","ingreso_mensual_usuario","tipo_trabajo"],
-            properties : {
+            properties: {
                 _id: {bsonType: "string", pattern: "^[0-9]{8}$", description: "DNI de 8 digitos"},
                 nombre: {bsonType: "string", minLength:1, maxLength:30},
                 edad:{bsonType: "int", minimum: 18, maximum: 65},
